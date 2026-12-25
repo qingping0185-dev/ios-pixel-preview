@@ -1,0 +1,180 @@
+{
+  "facts": {
+    "google-source": {
+      "psci_compatible": "arm,psci-1.0",
+      "psci_method": "smc",
+      "gicd_base": "0x10400000",
+      "gicd_size": "0x10000",
+      "gicr_base": "0x10440000",
+      "gicr_size": "0x200000",
+      "timer_clock_frequency": "24576000",
+      "timer_interrupts": "13,14,11,10",
+      "ext_24_5m_clock_frequency": "24576000",
+      "ext_200m_clock_frequency": "200000000",
+      "uart_base": "0x10870000",
+      "uart_size": "0x100",
+      "uart_compatible": "samsung,exynos-uart",
+      "uart_status": "okay",
+      "uart_android_driver_binding": "samsung,exynos-uart",
+      "display_panel_compatible": "google,gs-cm4",
+      "display_mode": "1280x2856",
+      "display_panel_driver_binding": "google,gs-cm4"
+    },
+    "device-record": {
+      "psci_method": "smc",
+      "gicd_base": "0x10400000",
+      "gicd_size": "0x10000",
+      "gicr_base": "0x10440000",
+      "gicr_size": "0x200000",
+      "timer_clock_frequency": "24576000",
+      "timer_interrupts": "13,14,11,10",
+      "uart_base": "0x10870000",
+      "uart_size": "0x100",
+      "uart_status": "okay",
+      "uart_compatible": "samsung,exynos-uart",
+      "display_panel_compatible": "google,gs-cm4",
+      "display_resolution": "1280x2856",
+      "stdout_path": "absent",
+      "simple_framebuffer": "absent",
+      "gicr_typer": "unknown",
+      "cntfrq_el0": "unknown"
+    },
+    "reference-platform": {
+      "gicr_size": "0x100000",
+      "timer_clock_frequency": "unknown",
+      "counter_frequency": "26000000",
+      "ext_26m_clock_frequency": "26000000",
+      "timer_missing_default": "0",
+      "gicr_debug_sgi_base_count": "8",
+      "gicr_debug_sgi_stride": "0x20000"
+    },
+    "upstream-path": {
+      "platform_profile": "qemu-virt fallback",
+      "psci_method_emitted": "hvc",
+      "upstream_gicd_base": "0x08000000",
+      "upstream_gicr_base": "0x080a0000",
+      "upstream_uart_base": "0x09000000",
+      "upstream_psci_hvc": "1",
+      "upstream_uart_field": "PL011",
+      "upstream_console": "UEFI ConOut",
+      "gop_available": "unknown",
+      "framebuffer_base": "unknown",
+      "uart_early_output": "unknown",
+      "first_diagnostic_line": "unknown"
+    }
+  },
+  "counts": {
+    "map_rows": 54,
+    "table_rows": 54,
+    "source_files": 18,
+    "differences": 10,
+    "unknowns": 7,
+    "errors": 0
+  },
+  "differences": [
+    {
+      "source_kind": "reference-platform",
+      "field": "gicr_size",
+      "value": "0x100000",
+      "unit": "bytes"
+    },
+    {
+      "source_kind": "reference-platform",
+      "field": "counter_frequency",
+      "value": "26000000",
+      "unit": "Hz"
+    },
+    {
+      "source_kind": "reference-platform",
+      "field": "ext_26m_clock_frequency",
+      "value": "26000000",
+      "unit": "Hz"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "platform_profile",
+      "value": "qemu-virt fallback",
+      "unit": "profile"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "psci_method_emitted",
+      "value": "hvc",
+      "unit": "conduit"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "upstream_gicd_base",
+      "value": "0x08000000",
+      "unit": "address"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "upstream_gicr_base",
+      "value": "0x080a0000",
+      "unit": "address"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "upstream_uart_base",
+      "value": "0x09000000",
+      "unit": "address"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "upstream_psci_hvc",
+      "value": "1",
+      "unit": "bool"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "upstream_uart_field",
+      "value": "PL011",
+      "unit": "driver"
+    }
+  ],
+  "unknowns": [
+    {
+      "source_kind": "device-record",
+      "field": "gicr_typer",
+      "value": "unknown",
+      "unit": "register"
+    },
+    {
+      "source_kind": "device-record",
+      "field": "cntfrq_el0",
+      "value": "unknown",
+      "unit": "Hz"
+    },
+    {
+      "source_kind": "reference-platform",
+      "field": "timer_clock_frequency",
+      "value": "unknown",
+      "unit": "Hz"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "gop_available",
+      "value": "unknown",
+      "unit": "n/a"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "framebuffer_base",
+      "value": "unknown",
+      "unit": "address"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "uart_early_output",
+      "value": "unknown",
+      "unit": "n/a"
+    },
+    {
+      "source_kind": "upstream-path",
+      "field": "first_diagnostic_line",
+      "value": "unknown",
+      "unit": "n/a"
+    }
+  ]
+}
