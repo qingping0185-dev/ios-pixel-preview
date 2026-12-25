@@ -1,0 +1,556 @@
+{
+  "schema": "ios-pixel.c-cycle.v1",
+  "cases": [
+    {
+      "id": "one",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "main",
+      "lines": [
+        "INIT 1 40960 65536 1 2 2 65536 0 0 0",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "keep",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "renew",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 2 1 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "move",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN MOVE 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "max",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 18446744073709551615 0 OK NONE"
+      ]
+    },
+    {
+      "id": "bad_generation",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 0 0 OK NONE",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "bad_keep",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 3 2 OK NONE",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "disabled_marker",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN GOOD 1 0 ABSENT NONE",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "board",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN BOARD 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "other",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN OTHER 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "entry",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN ENTRY 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "return",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN RETURN 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "write",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN WRITE 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "output",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN OUTPUT 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "map",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN MAP 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "overlap",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN OVERLAP 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "reserved",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN RESERVED 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "payload",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN PAYLOAD 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "short",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN SHORT 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "nolow",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN NOLOW 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "lowres",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN LOWRES 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "lowpay",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN LOWPAY 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "end",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN END 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "empty",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN EMPTY 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "zero",
+      "lines": [
+        "INIT 2 0 16384 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN ZERO 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "blocked",
+      "lines": [
+        "INIT 0 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "small",
+      "lines": [
+        "INIT 1 40960 45056 1 2 2 73728 0 0 0",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "rollback",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 0 0",
+        "RUN GOOD 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "mismatch",
+      "lines": [
+        "INIT 1 57344 65536 1 2 2 73728 0 0 0",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "taken",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "TAKE 57344 1",
+        "RUN GOOD 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "swap",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "SWAP",
+        "RUN GOOD 1 0 OK NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_fail_0",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 FAIL NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_fail_1",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 FAIL NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_reenter_0",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 REENTER NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_reenter_1",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 REENTER NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_drop_0",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 DROP NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_drop_1",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 DROP NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_replace_0",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 REPLACE NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_replace_1",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 REPLACE NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_swap_0",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 SWAP NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cb_swap_1",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 SWAP NONE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK MAIN_DRIFT",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK MAIN_REPLACE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK MAIN_LOST",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK MAIN_FROZEN",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK LOW_DRIFT",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK LOW_REPLACE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK LOW_LOST",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 0 OK LOW_FROZEN",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 0 0",
+        "RUN GOOD 1 0 OK ROLLBACK_DRIFT",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 0 0",
+        "RUN GOOD 1 0 OK ROLLBACK_REPLACE",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 0 0",
+        "RUN GOOD 1 0 OK ROLLBACK_LOST",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 0 0",
+        "RUN GOOD 1 0 OK ROLLBACK_FROZEN",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "renew_main",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN MOVE 2 1 OK MAIN_LOST",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "fail_main",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 FAIL MAIN_FROZEN",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "renew_low",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 OK NONE",
+        "RUN MOVE 2 1 OK LOW_LOST",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    },
+    {
+      "id": "fail_low",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "RUN GOOD 1 1 FAIL LOW_FROZEN",
+        "SNAP",
+        "RUN GOOD 1 0 OK NONE"
+      ]
+    }
+  ]
+}

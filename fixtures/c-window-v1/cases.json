@@ -1,0 +1,479 @@
+{
+  "schema": "ios-pixel.c-window.v1",
+  "cases": [
+    {
+      "id": "one_shot",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "retain",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "SNAP",
+        "CHECK"
+      ]
+    },
+    {
+      "id": "reuse",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "empty",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "SNAP",
+        "CHECK",
+        "CLOSE NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "renew",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 12 14 2 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "move",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 10 12 1 NONE",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "reopen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "external_check",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "TAKE 57344 1",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE",
+        "SNAP"
+      ]
+    },
+    {
+      "id": "external_close",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "TAKE 57344 1",
+        "CLOSE NONE",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "aba",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "SWAP",
+        "CLOSE NONE",
+        "CHECK",
+        "SNAP"
+      ]
+    },
+    {
+      "id": "aba_reuse",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "SWAP",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "no_low",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "blocked",
+      "lines": [
+        "INIT 0 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "failed_replan",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 10 12 2 LOW_LOST",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "invalid_payload",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 12 12 2 NONE",
+        "SNAP",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "reversed",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 14 12 1 NONE",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "bad_generation",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 12 14 0 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "page_overflow",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 1 4503599627370496 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "last_generation",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 18446744073709551615 NONE",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "single",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 0 0 0",
+        "GET 12 14 1 NONE",
+        "GET 12 14 1 NONE",
+        "GET 10 12 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "zero",
+      "lines": [
+        "INIT 1 0 32768 1 2 2 73728 2 32767 0",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "tie",
+      "lines": [
+        "INIT 2 0 16384 20480 36864 1 2 4 36864 0 0 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "largest",
+      "lines": [
+        "INIT 2 0 8192 16384 40960 1 2 6 40960 0 0 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "adjacent",
+      "lines": [
+        "INIT 2 0 8192 8192 16384 1 3 4 73728 0 0 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "alignment",
+      "lines": [
+        "INIT 1 4096 49152 4 4 8 73728 0 0 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "exclusive_ceiling",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 49151 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "inclusive_limit",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 65535 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_byte_cut",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 1 73727 73728",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "cuts_overlap",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 0 0 3 49151 53248 45056 49152 40960 40961",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "all_cuts",
+      "lines": [
+        "INIT 1 0 131072 1 2 2 131072 2 131071 7 0 1 8192 8193 16384 16385 24576 24577 32768 32769 40960 40961 49152 49153",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "payload_only",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 10 18 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "upper_edge",
+      "lines": [
+        "INIT 1 18446744073709522944 18446744073709547520 1 2 2 18446744073709551615 2 18446744073709551615 0",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "renew_no_window",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "GET 10 18 2 NONE",
+        "SNAP",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "take_before",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "TAKE 40960 2",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "single_low_zero",
+      "lines": [
+        "INIT 2 0 8192 16384 32768 1 2 4 73728 1 4095 0",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_repeat",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 NONE",
+        "GET 12 14 1 NONE",
+        "CHECK",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE LOW_DRIFT",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE LOW_REPLACE",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE LOW_LOST",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "low_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE LOW_FROZEN",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE MAIN_DRIFT",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE MAIN_REPLACE",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE MAIN_LOST",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "main_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 73727 0",
+        "GET 12 14 1 NONE",
+        "CLOSE MAIN_FROZEN",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_drift",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 ROLLBACK_DRIFT",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_replace",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 ROLLBACK_REPLACE",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_lost",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 ROLLBACK_LOST",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    },
+    {
+      "id": "rollback_frozen",
+      "lines": [
+        "INIT 2 40960 65536 65536 73728 1 2 2 73728 2 40959 0",
+        "GET 12 14 1 ROLLBACK_FROZEN",
+        "SNAP",
+        "CHECK",
+        "GET 12 14 1 NONE",
+        "CLOSE NONE"
+      ]
+    }
+  ]
+}

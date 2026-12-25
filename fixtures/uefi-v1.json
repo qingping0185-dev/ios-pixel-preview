@@ -1,0 +1,18 @@
+{
+  "schema": "ios-pixel.uefi-host.v1",
+  "page_size": 4096,
+  "cases": [
+    {"id":"cut","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[[12288,20480]]},"map":{"status":"ok","reason":"ok","free":[[4096,12288],[20480,36864]]},"request":[20480,2],"expected":"ok"},
+    {"id":"partial","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[[12287,12289]]},"map":{"status":"ok","reason":"ok","free":[[4096,8192],[16384,36864]]},"request":[8192,1],"expected":"unavailable"},
+    {"id":"adjacent","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[16384,32768],[4096,16384]],"reserved":[]},"map":{"status":"ok","reason":"ok","free":[[4096,16384],[16384,32768]]},"request":[12288,2],"expected":"unavailable"},
+    {"id":"unaligned","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4097,32769]],"reserved":[[20480,28672],[16384,24576]]},"map":{"status":"ok","reason":"ok","free":[[8192,16384],[28672,32768]]},"request":[28672,1],"expected":"ok"},
+    {"id":"dynamic","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":1,"ram":[[4096,36864]],"reserved":[]},"map":{"status":"blocked","reason":"dynamic_unknown","free":[]},"request":[4096,1],"expected":"blocked"},
+    {"id":"translation","input":{"translation":"unknown","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[]},"map":{"status":"blocked","reason":"translation_unknown","free":[]},"request":[4096,1],"expected":"blocked"},
+    {"id":"omitted","input":{"translation":"identity","reserved_complete":false,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[[4096,8192]]},"map":{"status":"blocked","reason":"reserved_incomplete","free":[]},"request":[12288,1],"expected":"blocked"},
+    {"id":"overlap","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,20480],[16384,32768]],"reserved":[]},"map":{"status":"blocked","reason":"ram_overlap","free":[]},"request":[8192,1],"expected":"blocked"},
+    {"id":"no_pages","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[[4096,36864]]},"map":{"status":"blocked","reason":"no_free_pages","free":[]},"request":[4096,1],"expected":"blocked"},
+    {"id":"zero","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[]},"map":{"status":"ok","reason":"ok","free":[[4096,36864]]},"request":[4096,0],"expected":"invalid_request"},
+    {"id":"misaligned","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[]},"map":{"status":"ok","reason":"ok","free":[[4096,36864]]},"request":[4097,1],"expected":"invalid_request"},
+    {"id":"spans_end","input":{"translation":"identity","reserved_complete":true,"dynamic_pending":0,"ram":[[4096,36864]],"reserved":[]},"map":{"status":"ok","reason":"ok","free":[[4096,36864]]},"request":[32768,2],"expected":"unavailable"}
+  ]
+}

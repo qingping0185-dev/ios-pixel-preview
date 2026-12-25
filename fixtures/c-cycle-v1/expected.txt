@@ -1,0 +1,261 @@
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 1 40960 65536 0 0 - - 0 0
+mock_marker idle 3 3 AR 0 1 40960 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker held 3 3 - 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker idle 5 5 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker held 7 7 RRAM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+closed idle 9 9 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker idle 9 9 RRAMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker idle 9 9 RRAMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+invalid_request held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.invalid_request 0 0
+mock_marker idle 5 5 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+invalid_request held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.invalid_request 0 0
+mock_marker idle 5 5 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_output held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_output 0 0
+mock_marker idle 5 5 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+unknown_target held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.unknown_target 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+unknown_target held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.unknown_target 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_entry held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_entry 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+return_unknown held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.return_unknown 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+storage_not_cleared held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.storage_not_cleared 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_output held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_output 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+window_mismatch idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.reused,regions.window_mismatch,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+closed idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+window_mismatch idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.reused,regions.window_mismatch,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+closed idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+window_mismatch idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.reused,regions.window_mismatch,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+closed idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+mock_marker idle 9 9 RRAMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+snapshot idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+no_map held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.no_map 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+closed idle 5 5 RR 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 0 16384 65536 73728 0 0 - - 0 0
+mock_marker idle 5 5 AMRR 0 2 0 16384 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+ready idle 0 0 - 0 0 0 0 - - 0 0
+blocked idle 0 0 - 0 0 0 0 - precheck.ok,acquire.blocked 0 0
+ready idle 0 1 - 0 1 40960 45056 0 0 - - 0 0
+no_window idle 0 1 - 0 1 40960 45056 0 0 - precheck.ok,acquire.no_window 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+low_unavailable idle 3 3 AMR 0 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.low_unavailable 0 0
+snapshot idle 3 3 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+closed idle 3 3 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 1 57344 65536 0 0 - - 0 0
+window_mismatch idle 3 3 AR 0 1 57344 65536 0 0 - precheck.ok,acquire.acquired,regions.window_mismatch,cleanup.closed 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+taken held 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - - 0 0
+ownership_unknown quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - precheck.ok,acquire.ownership_unknown 0 0
+snapshot quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - - 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+swapped held 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+ownership_unknown quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - precheck.ok,acquire.ownership_unknown 0 0
+snapshot quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+marker_failed idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.marker_failed,check.valid,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 9 9 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+marker_failed idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.marker_failed,check.valid,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 9 9 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 reentrant precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 9 9 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 reentrant precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+snapshot held 3 3 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+mock_marker idle 5 5 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.idle,ownership.ownership_unknown 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 9 9 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown idle 5 5 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.idle,ownership.ownership_unknown 0 0
+snapshot idle 5 5 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker idle 9 9 AMRR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown held 7 7 AMRRAM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,ownership.ownership_unknown 0 0
+snapshot held 7 7 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+mock_marker idle 9 9 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown held 7 7 AMRRAM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,ownership.ownership_unknown 0 0
+snapshot held 7 7 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+mock_marker idle 9 9 RR 0 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.reused,regions.ok,simulate.mock_marker,check.valid,cleanup.closed 0 0
+closed idle 9 9 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 3 5 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.ownership_unknown,ownership.ownership_unknown 0 0
+snapshot quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 3 5 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.ownership_unknown,ownership.ownership_unknown 0 0
+snapshot quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 4 5 AMRR 1 40960 2 3 49152 57344 61440 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 4 5 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 4 5 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 4 5 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 4 6 AMRR 1 40960 2 2 49152 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 4 6 - 1 40960 2 2 49152 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 4 6 - 1 40960 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 4 6 - 1 40960 2 2 49152 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 4 5 AMRR 1 40960 2 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 4 5 AMRR 1 40960 2 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.ownership_unknown 0 0
+snapshot quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 3 4 AMR 2 40960 2 65536 2 2 49152 57344 61440 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - - 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 57344 61440 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 3 5 AMR 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 5 - 2 40960 2 65536 2 1 49152 65536 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+cleanup_failed quarantined 3 4 AMR 2 40960 2 65536 2 2 49152 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.cleanup_failed 0 0
+snapshot quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 3 4 AMR 2 40960 2 65536 2 2 49152 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,cleanup.ownership_unknown 0 0
+snapshot quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+rollback_failed quarantined 2 3 AMR 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - precheck.ok,acquire.rollback_failed 0 0
+snapshot quarantined 2 3 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 2 3 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 2 3 - 1 40960 2 3 49152 57344 61440 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+rollback_failed quarantined 2 4 AMR 1 40960 2 2 49152 65536 65536 73728 0 0 - precheck.ok,acquire.rollback_failed 0 0
+snapshot quarantined 2 4 - 1 40960 2 2 49152 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 2 4 - 1 40960 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 2 4 - 1 40960 2 2 49152 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+rollback_failed quarantined 2 3 AMR 1 40960 2 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.rollback_failed 0 0
+snapshot quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+rollback_failed quarantined 2 3 AMR 1 40960 2 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.rollback_failed 0 0
+snapshot quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+quarantined quarantined 2 3 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+cleanup_failed quarantined 4 5 RR 1 40960 2 2 40960 65536 65536 73728 0 0 - precheck.ok,acquire.cleanup_failed 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 4 5 AMRR 1 40960 2 2 40960 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.marker_failed,check.valid,cleanup.ownership_unknown 0 0
+snapshot quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 4 5 - 1 40960 2 2 40960 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+mock_marker held 3 3 AM 2 40960 2 65536 2 1 49152 65536 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.mock_marker,check.valid,retain.held 0 0
+cleanup_failed quarantined 3 4 R 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - precheck.ok,acquire.cleanup_failed 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
+ready idle 0 1 - 0 2 40960 65536 65536 73728 0 0 - - 0 0
+ownership_unknown quarantined 3 4 AMR 2 40960 2 65536 2 2 49152 65536 65536 73728 1 1 - precheck.ok,acquire.acquired,regions.ok,simulate.marker_failed,check.valid,cleanup.ownership_unknown 0 0
+snapshot quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - - 0 0
+quarantined quarantined 3 4 - 2 40960 2 65536 2 2 49152 65536 65536 73728 0 0 - quarantine.quarantined 0 0
